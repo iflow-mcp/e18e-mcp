@@ -1,5 +1,11 @@
 # @e18e/mcp
 
+## 0.0.6
+
+### Patch Changes
+
+- 127e3ef: Bump various dependencies
+
 ## 0.0.5
 
 ### Patch Changes
